@@ -1,0 +1,2 @@
+# Requirements for Maze Search Algorithms Project
+python>=3.11
